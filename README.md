@@ -13,4 +13,4 @@ C/C++, CUDA, Python, MATLAB, OpenCV, PyTorch
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/emre-gk/)
+[LinkedIn](https://www.linkedin.com/in/emre-gok-eem/)
